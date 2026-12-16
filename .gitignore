@@ -1,0 +1,9 @@
+node_modules
+dist
+server/data
+.env
+backups
+TEST-LOGINS.txt
+*.apk
+Thumbs.db
+*.log
